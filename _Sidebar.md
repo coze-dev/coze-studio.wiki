@@ -3,7 +3,7 @@
 
 * [什么是 Coze Studio](1.-什么是-Coze-Studio) | [What is Coze Studio](1.-What-is-Coze-Studio)
 * [快速开始](2.-快速开始) | [Quick Start](2.-Quickstart)
- [项目配置](3.-模型配置) | [Project Configuration](3.-Model-configuration)
+* [项目配置](3.-模型配置) | [Project Configuration](3.-Model-configuration)
    * [模型配置](3.-模型配置) | [Model Configuration](3.-Model-configuration)
    * [插件配置](4.-插件配置) | [Plugin Configuration](4.-Plugin-Configuration)
    * [基础组件配置](5.-基础组件配置) | [Basic Configuration](5.-Basic-component-configuration)
