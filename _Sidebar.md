@@ -17,6 +17,7 @@
    * [执行工作流](6.-API-参考#执行工作流) | [Run Workflow](6.-API-Reference#execute-workflow)
    * [执行工作流（流式响应）](6.-API-参考#执行工作流流式响应) | [Stream Run Workflow](6.-API-Reference#execute-workflow-streaming-response)
    * [恢复运行工作流](6.-API-参考#恢复运行工作流) | [Resume Workflow](6.-API-Reference#resume-running-the-workflow)
+* [Chat SDK](8.-Chat-SDK) | [Chat SDK](8.-ChatSDK)
 * [开发规范](7.-开发规范) | [Developer Guide](7.-Development-Standards)
    * [项目架构](7.-开发规范#项目架构) | [Project Architecture](7.-Development-Standards#project-architecture)
    * [代码开发与测试](7.-开发规范#代码开发与测试) | [Code Development and Testing](7.-Development-Standards#code-development-and-testing)
