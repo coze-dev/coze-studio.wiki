@@ -22,3 +22,4 @@
    * [项目架构](7.-开发规范#项目架构) | [Project Architecture](7.-Development-Standards#project-architecture)
    * [代码开发与测试](7.-开发规范#代码开发与测试) | [Code Development and Testing](7.-Development-Standards#code-development-and-testing)
    * [故障排查](7.-开发规范#故障排查) | [Troubleshooting](7.-Development-Standards#troubleshooting)
+* [常见问题](9.-常见问题) | [FAQ](9.-FAQ)
