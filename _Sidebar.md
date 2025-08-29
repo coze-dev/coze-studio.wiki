@@ -14,9 +14,10 @@
    * [发起对话](6.-API-参考#发起对话) | [Chat](6.-API-Reference#chatv3)
    * [查看消息列表](6.-API-参考#查看消息列表) | [List Messages](6.-API-Reference#get-the-message-list)
    * [清除上下文](6.-API-参考#清除上下文) | [Clear context](6.-API-Reference#clear-context)
-   * [执行工作流](6.-API-参考#执行工作流) | [Run Workflow](6.-API-Reference#execute-workflow)
+   * [执行工作流](6.-API-参考#执行工作流) | [Run Workflow](6.-API-Reference#execute-workflow)https://github.com/coze-dev/coze-studio/wiki/6.-API-%E5%8F%82%E8%80%83#%E6%89%A7%E8%A1%8C%E5%AF%B9%E8%AF%9D%E6%B5%81%E6%B5%81%E5%BC%8F%E5%93%8D%E5%BA%94
    * [执行工作流（流式响应）](6.-API-参考#执行工作流流式响应) | [Stream Run Workflow](6.-API-Reference#execute-workflow-streaming-response)
    * [恢复运行工作流](6.-API-参考#恢复运行工作流) | [Resume Workflow](6.-API-Reference#resume-running-the-workflow)
+   * [执行对话流（流式响应）](6.-API-参考#执行工作流流式响应) | [Stream Run Chatflow](6.-API-Reference#execute-chat-flow-streaming-response)
 * [Chat SDK](8.-Chat-SDK) | [Chat SDK](8.-ChatSDK)
 * [开发规范](7.-开发规范) | [Development Standards](7.-Development-Standards)
    * [项目架构](7.-开发规范#项目架构) | [Project Architecture](7.-Development-Standards#project-architecture)
